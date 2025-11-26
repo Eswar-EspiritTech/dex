@@ -9,7 +9,6 @@ const Hero = () => {
 
   const handleConnectWallet = async () => {
     try {
-      console.log("window ethereum first")
       if (!window.ethereum) {
         toast.error("MetaMask not detected! Install MetaMask to continue.", {
           action: {
@@ -19,7 +18,6 @@ const Hero = () => {
         });
         return;
       }
-      console.log("window ethereum next")
 
       const accounts = await window.ethereum.request({
         method: "eth_requestAccounts",
